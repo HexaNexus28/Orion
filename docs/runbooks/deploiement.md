@@ -14,7 +14,7 @@ Le backend sert aussi la PWA depuis `wwwroot`.
 
 `appsettings.json` et `appsettings.Development.json` ne sont pas versionnés. En production, les
 valeurs arrivent par variables d'environnement : `Auth__JwtSecret` correspond à la clé `JwtSecret`
-de la section `Auth`. Le modèle complet est dans [`.env.example`](../.env.example).
+de la section `Auth`. Le modèle complet est dans [`.env.example`](../../.env.example).
 
 ### Valeurs obligatoires
 
