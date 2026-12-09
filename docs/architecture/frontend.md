@@ -60,7 +60,7 @@ La réponse s'affiche au fil de l'eau. Le mode texte ne parle pas.
 
 ## Flux vocal
 
-Voir [voice.md](voice.md).
+Voir [voix.md](voix.md).
 
 ## File différée
 

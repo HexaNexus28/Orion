@@ -64,7 +64,7 @@ Appliquer ensuite `memory/migrations/` dans l'ordre.
 
 ## Daemon
 
-Voir [daemon.md](daemon.md). `Daemon:Token` doit être identique à `DAEMON_WS_TOKEN`.
+Voir [../architecture/daemon.md](../architecture/daemon.md). `Daemon:Token` doit être identique à `DAEMON_WS_TOKEN`.
 
 ## Développement local
 

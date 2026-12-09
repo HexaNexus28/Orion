@@ -96,7 +96,7 @@ cd frontend && cp .env.example .env && npm install && npm run dev
 powershell -File scripts/install-daemon.ps1
 ```
 
-Les variables d'environnement sont décrites dans [docs/deployment.md](docs/deployment.md).
+Les variables d'environnement sont décrites dans [docs/runbooks/deploiement.md](docs/runbooks/deploiement.md).
 
 | Commande | Effet |
 |---|---|
@@ -119,15 +119,15 @@ docs/       documentation
 
 | Document | Contenu |
 |---|---|
-| [docs/architecture.md](docs/architecture.md) | couches, cascades, mémoire, authentification |
-| [docs/data-model.md](docs/data-model.md) | tables et migrations |
-| [docs/tools.md](docs/tools.md) | catalogue d'outils et création d'un outil |
-| [docs/voice.md](docs/voice.md) | pipeline vocal |
-| [docs/proactivity.md](docs/proactivity.md) | watchers et décision proactive |
-| [docs/daemon.md](docs/daemon.md) | daemon Windows |
-| [docs/frontend.md](docs/frontend.md) | PWA |
-| [docs/deployment.md](docs/deployment.md) | configuration, déploiement, CI |
-| [docs/security.md](docs/security.md) | modèle de menace, contrôles, signalement |
+| [docs/architecture/vue-ensemble.md](docs/architecture/vue-ensemble.md) | couches, cascades, mémoire, authentification |
+| [docs/architecture/modele-donnees.md](docs/architecture/modele-donnees.md) | tables et migrations |
+| [docs/architecture/outils.md](docs/architecture/outils.md) | catalogue d'outils et création d'un outil |
+| [docs/architecture/voix.md](docs/architecture/voix.md) | pipeline vocal |
+| [docs/architecture/proactivite.md](docs/architecture/proactivite.md) | watchers et décision proactive |
+| [docs/architecture/daemon.md](docs/architecture/daemon.md) | daemon Windows |
+| [docs/architecture/frontend.md](docs/architecture/frontend.md) | PWA |
+| [docs/runbooks/deploiement.md](docs/runbooks/deploiement.md) | configuration, déploiement, CI |
+| [docs/architecture/securite.md](docs/architecture/securite.md) | modèle de menace, contrôles, signalement |
 | [docs/roadmap.md](docs/roadmap.md) | état et prochaines étapes |
 | [AGENTS.md](AGENTS.md) | règles de contribution et décisions d'architecture |
 

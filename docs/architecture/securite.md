@@ -64,7 +64,7 @@ modèle ne dispose d'aucun outil pour confirmer lui-même.
 ## Secrets
 
 Les secrets arrivent par variables d'environnement et ne sont pas versionnés. Voir
-[deployment.md](deployment.md).
+[../runbooks/deploiement.md](../runbooks/deploiement.md).
 
 ## Données transmises à des tiers
 

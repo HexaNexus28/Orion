@@ -113,9 +113,9 @@ connexion, ce qui évite d'ouvrir un port sur le poste.
   audience distincte, accepté uniquement sur les chemins de flux.
 - Les origines WebSocket reprennent la liste CORS. Une liste vide empêche le démarrage.
 
-Voir [security.md](security.md).
+Voir [securite.md](securite.md).
 
 ## Configuration
 
 `appsettings.json` n'est pas versionné. En production, les valeurs arrivent par variables
-d'environnement. Voir [deployment.md](deployment.md).
+d'environnement. Voir [../runbooks/deploiement.md](../runbooks/deploiement.md).
